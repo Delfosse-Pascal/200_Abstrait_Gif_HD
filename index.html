@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accueil des collections - Galerie hors-ligne</title>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png" onerror="this.remove()">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon" onerror="this.remove()">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css" onerror="this.remove()">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css" onerror="this.remove()">
+<style>
+:root { color-scheme: dark; --font-main: 'Special Elite', Georgia, serif; --ink:#fff7dc; --muted:#eadfae; --panel:rgba(7,15,28,.94); --edge:rgba(216,180,93,.52); --gold:#d8b45d; --green:#0f4f3a; --night:#101638; --violet:#7450b8; }
+html[data-theme="light"] { color-scheme: light; --ink:#142019; --muted:#445066; --panel:rgba(255,251,234,.96); --edge:rgba(45,96,73,.28); --gold:#987033; --green:#2d6f4e; --night:#e8edf7; --violet:#6f4bb2; }
+* { box-sizing:border-box; }
+html { min-height:100%; background:#101638; }
+body { min-height:100%; margin:0; font-family:var(--font-main); color:var(--ink); background:#07111f; background:radial-gradient(circle at 18% 12%,rgba(216,180,93,.18),transparent 22rem),radial-gradient(circle at 82% 6%,rgba(116,80,184,.22),transparent 24rem),linear-gradient(145deg,#061b18 0%,#101638 52%,#231b42 100%); letter-spacing:0; }
+body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.18; background-image:linear-gradient(120deg,transparent 0 46%,rgba(216,180,93,.28) 47% 48%,transparent 49% 100%),radial-gradient(circle at 12% 78%,rgba(90,170,120,.35) 0 2px,transparent 3px),radial-gradient(circle at 72% 62%,rgba(216,180,93,.45) 0 2px,transparent 3px); background-size:180px 180px,120px 120px,150px 150px; }
+a { color:inherit; }
+body > nav.main-menu, body > nav.social-menu, body > header.toolbar { display:flex !important; justify-content:center !important; align-items:center !important; margin:0 auto !important; width:100% !important; float:none !important; text-align:center !important; box-sizing:border-box !important; }
+body > nav.main-menu > ul, body > nav.social-menu > ul { display:flex !important; justify-content:center !important; align-items:center !important; flex-wrap:wrap !important; gap:8px !important; margin:0 auto !important; padding:10px 12px !important; width:100% !important; list-style:none !important; float:none !important; }
+.main-menu { position:relative; z-index:4; background:rgba(4,12,22,.94); border-bottom:1px solid var(--edge); }
+.main-menu a, .social-menu a, .btn, .toolbar button { display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:8px 12px; border:1px solid var(--edge); border-radius:6px; text-decoration:none; background:rgba(255,255,255,.06); color:var(--ink); font:inherit; cursor:pointer; transition:transform .25s ease, background .25s ease, border-color .25s ease; white-space:normal; text-align:center; }
+body > nav.main-menu a, body > nav.social-menu a, body > header.toolbar button, body > header.toolbar a.btn { color:#fff7dc !important; background:rgba(10,18,36,.94) !important; border-color:rgba(216,180,93,.58) !important; text-shadow:0 2px 8px rgba(0,0,0,.95) !important; opacity:1 !important; filter:none !important; visibility:visible !important; text-indent:0 !important; overflow:visible !important; line-height:1.2 !important; font-weight:700 !important; font-size:1rem !important; min-width:110px !important; max-width:none !important; white-space:normal !important; }
+body > nav.main-menu a.active, body > header.toolbar .music-btn { background:linear-gradient(135deg,#0f4f3a,#4f3f94 58%,#d8b45d) !important; color:#fff8d8 !important; }
+body > header.toolbar [data-action="font"] { min-width:230px !important; }
+body > header.toolbar [data-action="theme"] { min-width:150px !important; }
+body > header.toolbar a.btn, body > header.toolbar [data-action="music"] { min-width:120px !important; }
+html[data-theme="light"] body > nav.main-menu a, html[data-theme="light"] body > nav.social-menu a, html[data-theme="light"] body > header.toolbar button, html[data-theme="light"] body > header.toolbar a.btn { color:#fff7dc !important; background:rgba(10,18,36,.94) !important; }
+.main-menu a:hover, .social-menu a:hover, .btn:hover, .toolbar button:hover { transform:translateY(-1px); background:rgba(216,180,93,.16); border-color:rgba(216,180,93,.7); }
+.main-menu a.active { background:linear-gradient(135deg,rgba(15,79,58,.95),rgba(116,80,184,.76)); border-color:rgba(216,180,93,.8); }
+.social-menu { position:relative; z-index:4; background:rgba(9,17,36,.9); }
+.toolbar { position:relative; z-index:4; gap:10px; flex-wrap:wrap; padding:10px 12px 14px; background:rgba(7,15,28,.94); border-bottom:1px solid var(--edge); }
+.music-btn { color:#fff; border-color:transparent; background:linear-gradient(90deg,#0f4f3a,#1d7b83,#7450b8,#d8b45d,#0f4f3a); background-size:240% 100%; animation:musicGlow 4s ease infinite; }
+@keyframes musicGlow { 0%,100% { background-position:0% 50%; } 50% { background-position:100% 50%; } }
+.site-shell { width:min(1180px,calc(100% - 28px)); margin:0 auto; padding:26px 0 42px; }
+.hero { position:relative; overflow:hidden; padding:clamp(28px,6vw,64px); min-height:220px; border-bottom:1px solid var(--edge); background:var(--hero-gradient); }
+.hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(3,10,17,.86),rgba(3,10,17,.42) 55%,rgba(3,10,17,.18)); pointer-events:none; }
+.hero h1 { position:relative; z-index:1; margin:0 0 12px; font-size:clamp(2rem,5vw,4.8rem); line-height:1; letter-spacing:0; color:#fff7dc; text-shadow:0 3px 14px rgba(0,0,0,.78); }
+.hero p { position:relative; z-index:1; max-width:760px; margin:6px 0; font-size:1.05rem; line-height:1.6; color:#fff2c7; text-shadow:0 2px 10px rgba(0,0,0,.76); }
+.breadcrumb { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:0 0 16px; color:var(--muted); }
+.breadcrumb a { color:var(--ink); text-decoration-color:var(--gold); }
+.collection-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:18px; align-items:stretch; }
+.collection-tile, .media-card, .audio-row, .model-row, .cursor-row { color:var(--ink); background:var(--panel); border:1px solid var(--edge); border-radius:8px; overflow:hidden; box-shadow:0 18px 40px rgba(0,0,0,.22); transition:transform .25s ease, border-color .25s ease; }
+.collection-tile:hover, .media-card:hover, .audio-row:hover, .model-row:hover, .cursor-row:hover { transform:translateY(-2px); border-color:rgba(216,180,93,.74); }
+.tile-visual { min-height:160px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,rgba(15,79,58,.88),rgba(16,22,56,.9),rgba(116,80,184,.76)); clip-path:var(--tile-shape); margin:14px; color:#fff3c8; font-size:1.4rem; text-align:center; padding:14px; }
+.tile-visual img { width:100%; height:180px; object-fit:cover; display:block; clip-path:var(--tile-shape); }
+.tile-body, .media-body { padding:14px; }
+.tile-body h2, .media-body h2 { margin:0 0 8px; font-size:1.2rem; overflow-wrap:anywhere; }
+.meta { margin:0; color:var(--muted); line-height:1.5; } html[data-theme="light"] .collection-tile, html[data-theme="light"] .media-card, html[data-theme="light"] .audio-row { color:#142019; } html[data-theme="dark"] .collection-tile, html[data-theme="dark"] .media-card, html[data-theme="dark"] .audio-row { color:#fff7dc; }
+.media-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:16px; }
+.media-visual { display:block; width:100%; min-height:176px; border:0; padding:0; margin:0; background:linear-gradient(135deg,rgba(15,79,58,.7),rgba(116,80,184,.45)); cursor:pointer; clip-path:var(--media-shape); overflow:hidden; }
+.media-visual img, .media-visual video { width:100%; height:210px; object-fit:cover; display:block; }
+.media-card audio, .audio-row audio, .media-card video { width:100%; }
+.filename { display:block; word-break:break-all; font-size:.95rem; color:var(--ink); margin-bottom:8px; }
+.pager { display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; margin:24px 0 4px; }
+.pager a, .pager span { min-width:40px; min-height:38px; display:inline-flex; align-items:center; justify-content:center; padding:8px 11px; border:1px solid var(--edge); border-radius:6px; text-decoration:none; background:rgba(255,255,255,.06); }
+.pager .current { background:rgba(216,180,93,.28); border-color:var(--gold); color:var(--ink); }
+.audio-list, .model-list, .cursor-list { display:grid; gap:12px; }
+.audio-row, .model-row, .cursor-row { padding:14px; }
+.lightbox { position:fixed; inset:0; z-index:20; display:none; align-items:center; justify-content:center; background:rgba(2,8,14,.92); padding:24px; }
+.lightbox.is-open { display:flex; }
+.lightbox img { max-width:min(96vw,1400px); max-height:84vh; object-fit:contain; border:1px solid var(--edge); box-shadow:0 24px 80px rgba(0,0,0,.5); }
+.lightbox button { position:absolute; border:1px solid var(--edge); background:rgba(16,22,56,.86); color:#fff; min-width:44px; min-height:44px; border-radius:6px; font-size:1.3rem; cursor:pointer; }
+.lightbox .close { top:18px; right:18px; }
+.lightbox .prev { left:18px; }
+.lightbox .next { right:18px; }
+.lightbox-caption { position:absolute; bottom:16px; left:24px; right:24px; text-align:center; color:#f7edce; word-break:break-all; }
+.fade-in { animation:fadeIn .28s ease both; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+.notice { padding:16px; margin:0 0 18px; background:rgba(216,180,93,.12); border:1px solid var(--edge); border-radius:8px; line-height:1.55; }
+@media (max-width:700px) { .main-menu a, .social-menu a, .btn, .toolbar button { min-height:36px; padding:7px 9px; font-size:.92rem; } .site-shell { width:min(100% - 18px,1180px); } .hero { padding:26px 18px; } .media-grid { grid-template-columns:repeat(auto-fill,minmax(145px,1fr)); } .media-visual img, .media-visual video { height:170px; } }
+</style>
+</head>
+<body>
+<nav class="main-menu" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;text-align:center;box-sizing:border-box;" aria-label="Menu principal"><ul><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener" class="active">Accueil</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/proget/index.html" target="_blank" rel="noopener">Menu Rapide</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/aliatoires/index.html" target="_blank" rel="noopener">Aleatoire</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html" target="_blank" rel="noopener">Mes Bannieres</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Musique_Finale_Pascal/index.html" target="_blank" rel="noopener">Musique Pascal</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html" target="_blank" rel="noopener">Menu Sociaux</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Mes-videos-Arts/index.html" target="_blank" rel="noopener">Mon Arts</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html" target="_blank" rel="noopener">Video en ligne</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html" target="_blank" rel="noopener">Clips Video</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/De_Folie_De_Pascal/index.html" target="_blank" rel="noopener">Folie De Pascal</a></li><li><a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Optical_Full_Life/index.htm" target="_blank" rel="noopener">Illution Optique</a></li></ul></nav>
+<nav class="social-menu" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;text-align:center;box-sizing:border-box;" aria-label="Menu social"><ul><li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li><li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li><li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li><li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li><li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li></ul></nav>
+<header class="toolbar" style="display:flex;justify-content:center;align-items:center;margin:0 auto;width:100%;float:none;text-align:center;box-sizing:border-box;" aria-label="Barre d'outils">
+<button type="button" class="music-btn" data-action="music" data-music-url="musique/index.html">Musique</button>
+<button type="button" data-action="font">Police : Special Elite</button>
+<a class="btn" href="index.html">Accueil</a>
+<button type="button" data-action="theme">Mode clair</button>
+</header>
+<section class="hero" style="--hero-gradient:linear-gradient(135deg,#0f4f3a,#101638 52%,#7450b8)">
+<h1>Collections abstraites hors-ligne</h1>
+<p>Un sous-bois num&eacute;rique rassemble ici les images et les musiques trouv&eacute;es dans cette arborescence.</p>
+<p>Les galeries s'ouvrent directement depuis le disque local, avec des chemins relatifs et une navigation claire entre les dossiers.</p>
+<p>Les ressources distantes restent facultatives : si elles ne r&eacute;pondent pas, la page conserve son visage et ses fonctions.</p>
+</section>
+<main class="site-shell">
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><span>Accueil</span></nav>
+<section class="collection-grid" aria-label="Collections">
+<a class="collection-tile fade-in" href="image/index.html" style="--tile-shape:circle(48% at 50% 50%)">
+<div class="tile-visual"><img src="image/001.jpg" alt="Image"></div>
+<div class="tile-body"><h2>Image</h2><p class="meta">200 images &middot; 4 page(s)</p></div>
+</a><a class="collection-tile fade-in" href="musique/index.html" style="--tile-shape:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%)">
+<div class="tile-visual">Musique</div>
+<div class="tile-body"><h2>Musique</h2><p class="meta">7 sons &middot; 1 page(s)</p></div>
+</a>
+</section>
+</main>
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Visionneuse">
+<button type="button" class="close" data-action="lightbox-close" aria-label="Fermer">x</button>
+<button type="button" class="prev" data-action="lightbox-prev" aria-label="Image pr&eacute;c&eacute;dente">&lsaquo;</button>
+<img alt="">
+<button type="button" class="next" data-action="lightbox-next" aria-label="Image suivante">&rsaquo;</button>
+<div class="lightbox-caption"></div>
+</div>
+<script>
+(function () {
+  'use strict';
+  var fonts = [
+    { label: 'Special Elite', stack: "'Special Elite', Georgia, serif" },
+    { label: 'Courier', stack: "'Courier New', Courier, monospace" },
+    { label: 'Georgia', stack: 'Georgia, serif' },
+    { label: 'Trebuchet', stack: "'Trebuchet MS', Arial, sans-serif" },
+    { label: 'Verdana', stack: 'Verdana, Geneva, sans-serif' }
+  ];
+  var curIdx = -1;
+  var images = [];
+  function setStyle(el, styles) {
+    if (!el) return;
+    for (var k in styles) el.style.setProperty(k, styles[k], 'important');
+  }
+  function storeGet(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function storeSet(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) {}
+  }
+  function closestAction(node) {
+    while (node && node !== document) {
+      if (node.getAttribute && node.getAttribute('data-action')) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+  function centerMenus() {
+    var styles = { display:'flex', 'justify-content':'center', 'align-items':'center', margin:'0 auto', width:'100%', float:'none', 'text-align':'center', 'box-sizing':'border-box' };
+    setStyle(document.querySelector('body > nav.main-menu'), styles);
+    setStyle(document.querySelector('body > nav.social-menu'), styles);
+    setStyle(document.querySelector('body > header.toolbar'), styles);
+  }
+  function lockControlText() {
+    var styles = { color:'#fff7dc', background:'rgba(10,18,36,.94)', 'border-color':'rgba(216,180,93,.58)', 'text-shadow':'0 2px 8px rgba(0,0,0,.95)', opacity:'1', filter:'none', visibility:'visible', 'text-indent':'0', overflow:'visible', 'line-height':'1.2', 'font-weight':'700', 'font-size':'1rem', 'min-width':'110px', 'max-width':'none', 'white-space':'normal' };
+    Array.prototype.forEach.call(document.querySelectorAll('body > nav.main-menu a, body > nav.social-menu a, body > header.toolbar button, body > header.toolbar a.btn'), function (el) { setStyle(el, styles); });
+    setStyle(document.querySelector('body > header.toolbar [data-action="font"]'), { 'min-width':'230px' });
+    setStyle(document.querySelector('body > header.toolbar [data-action="theme"]'), { 'min-width':'150px' });
+  }
+  function applyTheme(theme) {
+    var value = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', value);
+    var btn = document.querySelector('[data-action="theme"]');
+    if (btn) btn.textContent = value === 'light' ? 'Mode sombre' : 'Mode clair';
+  }
+  function applyFont(idx) {
+    var safe = ((idx % fonts.length) + fonts.length) % fonts.length;
+    document.documentElement.style.setProperty('--font-main', fonts[safe].stack);
+    var btn = document.querySelector('[data-action="font"]');
+    if (btn) btn.textContent = 'Police : ' + fonts[safe].label;
+    return safe;
+  }
+  function openLightbox(idx) {
+    if (!images.length) return;
+    curIdx = ((idx % images.length) + images.length) % images.length;
+    var box = document.querySelector('.lightbox');
+    var img = document.querySelector('.lightbox img');
+    var cap = document.querySelector('.lightbox-caption');
+    if (!box || !img) return;
+    img.src = images[curIdx].src;
+    img.alt = images[curIdx].alt;
+    if (cap) cap.textContent = images[curIdx].alt;
+    box.classList.add('is-open');
+    box.setAttribute('aria-hidden', 'false');
+  }
+  function closeLightbox() {
+    var box = document.querySelector('.lightbox');
+    var img = document.querySelector('.lightbox img');
+    if (box) {
+      box.classList.remove('is-open');
+      box.setAttribute('aria-hidden', 'true');
+    }
+    if (img) img.removeAttribute('src');
+    curIdx = -1;
+  }
+  function init() {
+    centerMenus();
+    lockControlText();
+    applyTheme(storeGet('theme') || 'dark');
+    lockControlText();
+    var storedFont = parseInt(storeGet('font-idx') || '0', 10);
+    if (isNaN(storedFont)) storedFont = 0;
+    applyFont(storedFont);
+    images = Array.prototype.map.call(document.querySelectorAll('[data-lightbox-src]'), function (el) {
+      return { src: el.getAttribute('data-lightbox-src'), alt: el.getAttribute('data-lightbox-title') || '' };
+    });
+  }
+  document.addEventListener('DOMContentLoaded', init, { once: true });
+  document.addEventListener('click', function (event) {
+    var action = closestAction(event.target);
+    if (!action) return;
+    var name = action.getAttribute('data-action');
+    if (name === 'theme') {
+      event.preventDefault();
+      var nextTheme = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      applyTheme(nextTheme);
+      storeSet('theme', nextTheme);
+    } else if (name === 'font') {
+      event.preventDefault();
+      var current = parseInt(storeGet('font-idx') || '0', 10);
+      if (isNaN(current)) current = 0;
+      var nextFont = applyFont(current + 1);
+      storeSet('font-idx', String(nextFont));
+    } else if (name === 'music') {
+      event.preventDefault();
+      var url = action.getAttribute('data-music-url') || 'musique/index.html';
+      window.open(url, 'lecteurMusique', 'width=480,height=380,scrollbars=yes,resizable=yes');
+    } else if (name === 'lightbox') {
+      event.preventDefault();
+      openLightbox(parseInt(action.getAttribute('data-lightbox-index') || '0', 10));
+    } else if (name === 'lightbox-close') {
+      event.preventDefault();
+      closeLightbox();
+    } else if (name === 'lightbox-prev') {
+      event.preventDefault();
+      if (curIdx >= 0) openLightbox(curIdx - 1);
+    } else if (name === 'lightbox-next') {
+      event.preventDefault();
+      if (curIdx >= 0) openLightbox(curIdx + 1);
+    }
+  });
+  document.addEventListener('keydown', function (event) {
+    if (curIdx < 0) return;
+    if (event.key === 'Escape') closeLightbox();
+    if (event.key === 'ArrowLeft') openLightbox(curIdx - 1);
+    if (event.key === 'ArrowRight') openLightbox(curIdx + 1);
+  });
+})();
+</script>
+</body>
+</html>
